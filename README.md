@@ -14,9 +14,12 @@ hands-on testing.
 ## What's inside
 
 - [YouTube API - Search Endpoint](youtube-api/search-endpoint.md)
-- [YouTube API - Videos:list Endpoint](youtube-api/videos-endpoint.md)
-- [YouTube API - Search vs Videos:list Comparison](youtube-api/search-vs-videos-comparison.md)
+- [YouTube API - Videos:list Endpoint](youtube-api/videos-endpoint.md) —
+  includes a comparison with the Search endpoint
 - [Google Books API - Volumes Search](google-books-api/volumes-search.md)
+- [Go CRUD API - Documentation Rewrite](go-crud-rewrite/improved-documentation.md) —
+  a before/after case study on documenting an undocumented open-source
+  project ([full case study](go-crud-rewrite/before-after-case-study.md))
 
 ## Contact
 
