@@ -19,7 +19,13 @@ hands-on testing.
 - [Google Books API - Volumes Search](google-books-api/volumes-search.md)
 - [Go CRUD API - Documentation Rewrite](go-crud-rewrite/improved-documentation.md) —
   a before/after case study on documenting an undocumented open-source
-  project ([full case study](go-crud-rewrite/before-after-case-study.md))
+  project ([full case study](go-crud-rewrite/before-after-case-study.md)).
+  [PR submitted to the original repo](https://github.com/binh234/go-project/pull/2)
+
+## Case Studies
+
+- [Documenting Search Endpoints Across Two APIs](case-studies/documentation-process.md)
+- [Documenting an Undocumented Go CRUD API](go-crud-rewrite/before-after-case-study.md)
 
 ## Contact
 
