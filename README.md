@@ -2,10 +2,7 @@
 
 ## About
 
-Hi, I'm Khansa, an aspiring Technical Writer specializing in API
-documentation. This repository contains sample documentation I created
-to demonstrate my ability to explain technical concepts clearly for
-developers.
+Hi, I'm Khansa — a Technical Writer with a software engineering background, specializing in API documentation. I currently write and test documentation for 30+ payment integrations in production, and this repository showcases independent samples of my API documentation work.
 
 Each document includes endpoint descriptions, parameters, example
 requests/responses, and notes on edge cases I discovered through
